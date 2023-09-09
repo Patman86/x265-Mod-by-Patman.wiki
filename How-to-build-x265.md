@@ -39,7 +39,7 @@ Example
 
 Build_Script_x265.bat 64 O AVX - created a 64bit version of the regular build with AVX optimizations
 
-The scripts called Auto_ generate all versions of the 64bit build of my mod.
+The scripts called Auto_ generate all versions of the 64bit build of my mod, but needed the Build_Script.
 
 Scripts
 
