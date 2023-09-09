@@ -40,3 +40,13 @@ Example
 Build_Script_x265.bat 64 O AVX - created a 64bit version of the regular build with AVX optimizations
 
 The scripts called Auto_ generate all versions of the 64bit build of my mod.
+
+Scripts
+
+***
+
+[msys2 Auto_Build_Script](https://www.mediafire.com/file/63a5akmadherfu0/Auto_Build_Script_x265.sh/file)
+[msys2 Build_Script](https://www.mediafire.com/file/0yad38jc0yhi0jv/Build_Script_x265.sh/file)
+
+[MSVC Auto_Build_Script](https://www.mediafire.com/file/sb33ba9dsye7zjo/Auto_Build_Script_x265.bat/file)
+[MSVC Build_Script](https://www.mediafire.com/file/j33lfgezvmlkdm4/Build_Script_x265.bat/file)
