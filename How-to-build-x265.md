@@ -48,5 +48,5 @@ Scripts
 * [msys2 Auto_Build_Script](https://www.mediafire.com/file/63a5akmadherfu0/Auto_Build_Script_x265.sh/file)
 * [msys2 Build_Script](https://www.mediafire.com/file/0yad38jc0yhi0jv/Build_Script_x265.sh/file)
 
-* [MSVC Auto_Build_Script](https://www.mediafire.com/file/sb33ba9dsye7zjo/Auto_Build_Script_x265.bat/file)
+* [MSVC Auto_Build_Script](https://www.mediafire.com/file/w7k3cjiy151nboq/Auto_Build_Script_x265.bat/file)
 * [MSVC Build_Script](https://www.mediafire.com/file/j33lfgezvmlkdm4/Build_Script_x265.bat/file)
